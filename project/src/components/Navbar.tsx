@@ -12,7 +12,7 @@ export default function Navbar() {
         <div className="flex justify-between items-center h-16">
           <Link to="/" className="flex items-center space-x-2 text-green-700 hover:text-green-800 transition-colors">
             <Sprout className="w-8 h-8" />
-            <span className="font-bold text-xl">Crop Prediction System</span>
+            <span className="font-bold text-xl">AgroCast</span>
           </Link>
 
           <div className="flex space-x-8">
@@ -30,7 +30,7 @@ export default function Navbar() {
                 isActive('/yield') ? 'text-green-700 border-b-2 border-green-700' : 'text-gray-600 hover:text-green-700'
               } transition-colors pb-1`}
             >
-              Yield Prediction
+              Yield Forecasting
             </Link>
             <Link
               to="/price"
@@ -38,7 +38,7 @@ export default function Navbar() {
                 isActive('/price') ? 'text-green-700 border-b-2 border-green-700' : 'text-gray-600 hover:text-green-700'
               } transition-colors pb-1`}
             >
-              Price Prediction
+              Market Analysis
             </Link>
             <Link
               to="/about"

@@ -25,7 +25,7 @@ export default function Home() {
                 <TrendingUp className="w-12 h-12 text-green-700" />
               </div>
               <h2 className="text-2xl font-bold text-gray-900 mb-3">
-                Yield Prediction
+                Yield Forecasting
               </h2>
               <p className="text-gray-600 mb-4">
                 Predict expected crop yields based on state, season, and crop type
@@ -46,7 +46,7 @@ export default function Home() {
                 <DollarSign className="w-12 h-12 text-green-700" />
               </div>
               <h2 className="text-2xl font-bold text-gray-900 mb-3">
-                Price Prediction
+                Market Analysis
               </h2>
               <p className="text-gray-600 mb-4">
                 Get market price forecasts for major crops across leading markets
